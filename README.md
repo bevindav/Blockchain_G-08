@@ -150,7 +150,7 @@ Frontend tanpa Docker: `cd frontend && npm ci && BACKEND_URL=http://localhost:40
 
 ## Video demonstrasi
 
-> Link video presentasi dan demo: **_(diisi setelah rekaman)_**
+> Link video presentasi dan demo: https://youtu.be/xTWXpkAIqI4
 
 ## Lisensi
 
